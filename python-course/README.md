@@ -8,3 +8,5 @@ Course 1 of the Khan's AI learning path. One folder per lecture, with the exact 
 - [Lecture 4: Comprehensions, iterators and generators](lecture-04-generators)
 - [Lecture 5: Functions as objects and decorators](lecture-05-decorators)
 - [Lecture 6: Object-oriented Python](lecture-06-oop)
+- [Lecture 7: Dataclasses, enums and type hints](lecture-07-dataclasses)
+- [Lecture 8: Errors, exceptions and logging](lecture-08-exceptions)
