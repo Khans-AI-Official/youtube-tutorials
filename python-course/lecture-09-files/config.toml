@@ -1,0 +1,14 @@
+# Settings for organiser.py
+[organiser]
+source = "downloads"
+report = "report.json"
+
+[categories]
+Images = [".jpg", ".jpeg", ".png", ".gif"]
+Documents = [".pdf", ".docx", ".txt", ".md", ".pptx"]
+Data = [".csv", ".json", ".xlsx", ".sql"]
+Archives = [".zip"]
+Audio = [".mp3", ".wav"]
+Video = [".mp4"]
+Code = [".py", ".html"]
+Installers = [".exe", ".msi"]
