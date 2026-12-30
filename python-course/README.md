@@ -14,3 +14,5 @@ Course 1 of the Khan's AI learning path. One folder per lecture, with the exact 
 - [Lecture 10: Context managers and resource handling](lecture-10-context-managers)
 - [Lecture 11: Working with APIs and the web](lecture-11-apis)
 - [Lecture 12: Testing with pytest](lecture-12-pytest)
+- [Lecture 13: Debugging and profiling](lecture-13-debugging-profiling)
+- [Lecture 14: NumPy and vectorisation](lecture-14-numpy)
