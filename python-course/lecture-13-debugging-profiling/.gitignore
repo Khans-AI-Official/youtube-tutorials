@@ -1,0 +1,4 @@
+books/
+*.prof
+*.lprof
+__pycache__/
